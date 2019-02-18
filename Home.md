@@ -1,1 +1,0 @@
-Welcome to the ECE387_Midterm wiki! The links to the right are organized by device, each link will direct you to either an application tutorial or the designated device or to an experimental procedure. 
