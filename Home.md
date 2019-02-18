@@ -1,3 +1,1 @@
-Welcome to the ECE387_Midterm wiki! 
-
-First, read through the Project Overview tab to the right.
+Welcome to my midterm project on the Photoresistor and the Flex Sensor! Please, make your way to the Project Overview tab to the right.
