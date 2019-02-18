@@ -1,3 +1,3 @@
 Welcome to my midterm project on the Photoresistor and Flex Sensor! Please, make your way to the Project Overview tab to the right...
 
-![](https://cdn.sparkfun.com//assets/parts/2/4/6/2/09088-02-L.jpg)
+https://cdn.instructables.com/FOH/F83V/IAMCFJPJ/FOHF83VIAMCFJPJ.LARGE.jpg
