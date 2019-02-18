@@ -1,2 +1,0 @@
-Flex Sensor Project Overview:
-
