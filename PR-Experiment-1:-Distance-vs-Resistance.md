@@ -22,3 +22,7 @@
 **Results:** The following figure plots the distance at which the flashlight was held in relation to the photoresistor versus the corresponding resistance value of the photoresistor at each distance. 
 
 ![](https://i.imgur.com/TM96Pn0.png)
+
+**Discussion & Limitations:** As you can see from Figure 1, there is a direct correlation between the distance that a light source is in relation to a photoresistor, and the output resistance of that photoresistor.  As we increase the distance between the photoresistor and the light source, as expected, the resistance increases.  As the light source moves away from the photoresistor, the light intensity factor decreases which means less photons hit the photoresistor directly, thus causing less of a reaction in the photoresistors semiconducting material.
+
+One limitation of this experiment was the ability to take measurements at a distance greater than 98 inches away due to the size of my dark room.  Generally, as you continue to increase in distance exponentially higher resistance values (>1M Ohm) will be generated.
