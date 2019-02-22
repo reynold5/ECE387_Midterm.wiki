@@ -2,9 +2,9 @@ Remaining pages to the right of the Project Overview will discuss various topics
 
 For the photoresistor, various experiments are outlined below, each providing detailed information on photoresistor operation and specifications. The goal of these experiments is to give the user a better understanding of specs and capabilities unique to the photoresistor. Follow the page to the right with the corresponding name for the experiments procedure, results, discussion, and possible applications, relating to each individual experiment:
 
-* PR Experiment 1: Color/Wavelength Filtration
-* PR Experiment 2: Affects of Shade
-* PR Experiment 3: Light Intensity vs Resistance Output
+* PR Experiment 1: Distance vs Resistance
+* PR Experiment 2: Light Intensity vs Resistance
+* PR Experiment 3: Color Filtration vs Resistance
 
 For the flex sensor, a more practical approach is to discuss various useful applications relating the flex sensors ability to control or interface with other more complicated devices. Follow the page to the right with the corresponding name for procedure, tutorials, and application discussions, relating to each application of the flex sensor:
 
