@@ -3,3 +3,4 @@ Welcome to my midterm project on the Photoresistor and Flex Sensor! Please, make
 YouTube Video: Normal operation of a photoresistor:
 
 
+
