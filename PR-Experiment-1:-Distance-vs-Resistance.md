@@ -1,4 +1,4 @@
-**Purpose:** The purpose of this experiment was to correlate the distance of a light source from the photoresistor in relation to the resistance output of the photoresistor within a simple circuit utilizing the Arduino Uno microprocessor.
+**Purpose:** The purpose of this experiment was to correlate the distance of a light source from the photoresistor in relation to the resistance output of the photoresistor within a simple circuit utilizing the Arduino Uno microprocessor. In this experiment, a 200 lumen flashlight was held as a constant and the only source of light throughout the experiment and from which all measurements were taken.  
 
 **Materials Used:** 
 * Arduino Board/Arduino Software
