@@ -16,15 +16,8 @@
 1. Arrange the photoresistor and the 10k ohm resistor as illustrated in the "PR Simple Circuit Source Code" document located in the "Code" tab above.
 2. Copy the source code provided into the Arduino software, compile the program, and upload it to the microprocessor.
 3. Ensure your Arduino microprocessor and attached circuitry are relocated to a very dark room. Ensure the measurement panel on the Arduino software is displayed.
-4. Use the measuring tape to mark 2 inch intervals, starting
-
-
-
-
-
-
-
-
+4. Shine the flashlight directly onto the photocell of the photoresistor at 2 inch increments from 2-98 inches away, verify your distance by utilizing the tape measure.  
+5. At each 2 inch increment, record the resistance value displayed on the measurement panel of the Arduino software. 
 
 **Results:**
 
