@@ -19,6 +19,6 @@
 4. Shine the flashlight directly onto the photocell of the photoresistor at 2 inch increments from 2-98 inches away, verify your distance by utilizing the tape measure.  
 5. At each 2 inch increment, record the resistance value displayed on the measurement panel of the Arduino software. 
 
-**Results:**
+**Results:** The following figure plots the distance at which the flashlight was held in relation to the photoresistor versus the corresponding resistance value of the photoresistor at each distance. 
 
 ![](https://i.imgur.com/TM96Pn0.png)
