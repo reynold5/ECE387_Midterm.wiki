@@ -6,6 +6,41 @@ Before building your flex sensor circuit, use a multimeter to measure the resist
 
 Also, the pins of a flex sensor aren't as thick as most other sensors or basic components normally used with a breadboard. This difference in thickness causes the flex sensor to easily slip out of the breadboard during testing. Be sure to firmly hold the flex sensor in place during testing, or if possible solder the flex sensor in place.
 
-**Examination of Source Code:**
+**Examination of Source Code:** 
+
+`const int sensorINPUT = A0; // Pin connected to voltage divider output
+
+const float VCC = 4.98; // Measured voltage of Ardunio 5V line
+const float resistorVALUE = 10968; // Total resistance value of any resistors used in the circuit
+//Choose a total resistance value in between your straightR and bentR value
+//Your resistorVALUE contributes to the sensitivity of your measurements
+
+
+const float straightR = 9140.0; // resistance when straight
+const float bentR = 16000; // resistance at 90 deg
+//These values can be adjusted later to give better approximated angle measurements
+
+void setup() 
+{
+  Serial.begin(9600);
+  pinMode(sensorINPUT, INPUT);
+}
+
+void loop() 
+{
+  int flexADC = analogRead(sensorINPUT); //Reads voltage change made by bending of sensor
+  //Stores voltage change as an ADC factor between 0-1023
+  float flexV = flexADC * VCC / 1023.0; //Converts ADC value into a voltage
+  float flexR = resistorVALUE * (VCC / flexV - 1.0); //Calculates resistance of flex sensor
+  Serial.println("Resistance: " + String(flexR) + " ohms");
+
+  // Use the calculated resistance to estimate the sensor's
+  // bend angle:
+  float angle = map(flexR, straightR, bentR,
+                   0, 90.0);
+  Serial.println("Bend: " + String(angle) + " degrees");
+  Serial.println();
+
+  delay(500);`
 
  
