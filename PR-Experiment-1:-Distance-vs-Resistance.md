@@ -8,7 +8,6 @@
 * 3 Wires
 * 200 Lumen Flashlight
 * Tape Measure
-* Light Meter (I used the "Light Meter" app on iOS for iPhone)
 * Very Dark Room
 * PR Simple Circuit Source Code
 
