@@ -4,7 +4,7 @@
 ![](https://i.imgur.com/0mf4U8x.png)
 Picture Source: https://learn.sparkfun.com/tutorials/flex-sensor-hookup-guide/all
 
-**Considerations:** In the case of flex sensors, it is important to realize that the resistance of the flex sensor when straight and when bent can vary significantly from flex sensor to flex sensor. Most references regarding flex sensors suggest that when straight most flex sensors will measure resistance at approximately 30k Ohm and 70k Ohms went bent. Realistically, these numbers will vary.  For example, the flex sensor that I used registered at approximately 9200 Ohms when straight and 16k Ohms went bent. 
+**Considerations:** In the case of flex sensors, it is important to realize that the resistance of the flex sensor when straight and when bent can vary significantly from flex sensor to flex sensor. Most references regarding flex sensors suggest that when straight most flex sensors will measure resistance at approximately 30k Ohm and 70k Ohms went bent. Realistically, these numbers will vary.  For example, the flex sensor that I used registered at approximately 9200 Ohms when straight and 16k Ohms went bent to 90 degrees. 
 
 Before building your flex sensor circuit, use a multimeter to measure the resistance of your particular flex sensor when bent and when straight. Record these measurements for later use within the source code.  
 
