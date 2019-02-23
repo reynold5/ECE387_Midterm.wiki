@@ -23,6 +23,7 @@
 5. In the dark room, arrange the foam board so that the desired cutout is 18.5 inches directly above the photoresistor. Place the light meter as close to the photoresistor as possible without impeding the light source from the photoresistor.  
 6. Pressing the flashlight firmly against the board, shine the flashlight through each cutout and record both the light intensity (via the light meter) and the resistance value displayed on the measurement display within the Arduino software. 
 
-**Results:**
+**Results:** The following figure correlates the relationship of light intensity (in Lumens) and resistance output of the photoresistor.  
+![](https://i.imgur.com/H5Gdk1t.png)
 
 **Discussion & Limitations:**
