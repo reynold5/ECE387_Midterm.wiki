@@ -28,10 +28,13 @@ When you take your initial bent resistance measurement for your flex sensor, you
 
 `void setup() `
 `{`
+
   `Serial.begin(9600);`
+
   `pinMode(sensorINPUT, INPUT);`
 `}`
 `void loop() `
+
 `{`
   `int flexADC = analogRead(sensorINPUT); //Reads voltage change made by bending of sensor`
 
