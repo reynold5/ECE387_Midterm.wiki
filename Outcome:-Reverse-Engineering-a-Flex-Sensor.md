@@ -18,13 +18,13 @@ Also, the pins of a flex sensor aren't as thick as most other sensors or basic c
 
 `const float resistorVALUE = 10968; `
 
-In the line of code above, the resisorVALUE should be the total resistance of all resistors within your circuit (excluding any resistance taken from your flex sensor).  This should be a value between the measured resistance values of your straight and bent flex sensor.  Picking a resistance value between your measured straight and bent values for your flex sensor will allow for the appropriate static resistance within the voltage division circuit you will create on your breadboard.      
+In the line of code above, the resisorVALUE should be the total resistance of all resistors within your circuit (excluding any resistance taken from your flex sensor).  This should be a value between the measured resistance values of your straight (straightR) and bent (bentR) flex sensor.  Picking a resistance value between your measured straight and bent values for your flex sensor will allow for the appropriate static resistance within the voltage division circuit you will create on your breadboard.      
 
 `const float straightR = 9140.0; // resistance when straight`
 
 `const float bentR = 16000; // resistance at 90 deg`
 
-When you take your initial bent resistance measurement for your flex sensor, you will notice an exact value is hard to obtain because it is difficult to keep the sensor perfectly still when bending.  An approximate measurement will have to be used for the bentR variable above.  The variables straightR and bentR will most likely need to be adjusted later to achieve more consistent angular measurements.   
+When you take your initial bent resistance measurement for your flex sensor, you will notice an exact value is hard to obtain because it is difficult to keep the sensor perfectly still when bending. An approximate measurement will have to be used for the bentR variable above.  The variables straightR and bentR will most likely need to be adjusted later to achieve more consistent angular measurements.   
 
 `void setup() `
 `{`
