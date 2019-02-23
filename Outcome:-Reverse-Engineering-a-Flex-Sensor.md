@@ -45,7 +45,7 @@ When you take your initial bent resistance measurement for your flex sensor, you
 
   `Serial.println("Resistance: " + String(flexR) + " ohms");`
 
-The variable flexADC above takes the voltage change caused by the flexing of the flex sensor (which causes a resistance change in the voltage division circuit, thus creating a voltage change on pin A0), and converts this voltage change through an ADC converter into a number between 0-1023.  
+The variable flexADC above takes the voltage change caused by the flexing of the flex sensor (which causes a resistance change in the voltage division circuit, thus creating a voltage change on pin A0), and converts this voltage change through an ADC converter into a number between 0-1023. Generally, as the flex sensors resistance increases as it bends, the voltage on A0 goes to zero, and it is moved back into the straight position the voltage increases back to 5V. In the equation for flexV, the ADC conversion equation is used to convert the ADC binary value back into a voltage value which is stored in variable flexV.  The resistance equation for flexR, then uses the voltage value stored in flexV to calculate the resistance output of the flex sensor as it bends. 
 
   `float angle = map(flexR, straightR, bentR,`
                    `0, 90.0);`
