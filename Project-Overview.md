@@ -8,6 +8,6 @@ For the photoresistor, various experiments are outlined below, each providing de
 
 For the flex sensor, the circuit source code was examined from a reverse engineering standpoint to help the user better understand how various parameters within the code can be changed depending on desired outcomes. Follow the page to the right with the corresponding name for more information relating to the flex sensor:
 
-* Outcome: Reverse Engineering the Flex Sensor
+* Outcome: Reverse Engineering a Flex Sensor
 
 When relevant, code relating to each experiment/application will be listed with the corresponding name under the "Code" tab above. 
