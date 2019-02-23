@@ -33,6 +33,7 @@ When you take your initial bent resistance measurement for your flex sensor, you
 
   `pinMode(sensorINPUT, INPUT);`
 `}`
+
 `void loop() `
 
 `{`
