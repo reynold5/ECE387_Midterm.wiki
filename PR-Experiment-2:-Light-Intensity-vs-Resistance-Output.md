@@ -20,5 +20,7 @@
 3. Ensure your Arduino microprocessor and attached circuitry are relocated to a very dark room. Ensure the measurement panel on the Arduino software is displayed.
 4. Using your ruler, measure the diameter of the face of your flashlight (my flashlight face was 3.60cm). In 0.25cm increments, make square cutouts in your foam board that increase by 0.25cm increments until you've made a cutout the same diameter of your flashlight. Below is a figure of the desired outcome. 
 ![](https://i.imgur.com/OrM3fxx.jpg)
+5. In the dark room, arrange the foam board so that the desired cutout is 18.5 inches directly above the photoresistor. Place the light meter as close to the photoresistor as possible without impeding the light source from the photoresistor.  
+6. Pressing the flashlight firmly against the board, shine the flashlight through each cutout and record both the light intensity (via the light meter) and the resistance value displayed on the measurement display within the Arduino software. 
 
 **Discussion & Limitations:**
