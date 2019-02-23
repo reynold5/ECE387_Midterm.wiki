@@ -1,5 +1,10 @@
 **Purpose:** The purpose of this information is to provide the user with a greater understanding of the overall operation of a flex sensor.  The goal is to work backwards from the sensor code used with the Arduino to better understand the mathematical operations used to calculate resistance and angle as the flex sensor is bent.  Refer to the "**FS Simple Circuit Code**" under the "Code" tab above for the exact source code referenced in this document.  
 
+**Circuit Setup: **
+![](https://i.imgur.com/0mf4U8x.png)
+
+
+
 **Considerations:** In the case of flex sensors, it is important to realize that the resistance of the flex sensor when straight and when bent can vary significantly from flex sensor to flex sensor. Most references regarding flex sensors suggest that when straight most flex sensors will measure resistance at approximately 30k Ohm and 70k Ohms went bent. Realistically, these numbers will vary.  For example, the flex sensor that I used registered at approximately 9200 Ohms when straight and 16k Ohms went bent. 
 
 Before building your flex sensor circuit, use a multimeter to measure the resistance of your particular flex sensor when bent and when straight. Record these measurements for later use within the source code.  
@@ -14,7 +19,7 @@ Also, the pins of a flex sensor aren't as thick as most other sensors or basic c
 
 `const float resistorVALUE = 10968; `
 
-In the line of code above, the resisorVALUE should be the total resistance of all resistors within your circuit (excluding any resistance taken from your flex sensor).  This should be a value between the measured resistance values of your straight and bent flex sensor.    
+In the line of code above, the resisorVALUE should be the total resistance of all resistors within your circuit (excluding any resistance taken from your flex sensor).  This should be a value between the measured resistance values of your straight and bent flex sensor.  Picking a resistance value between your measured straight and bent values for your flex sensor will allow for the appropriate static resistance within the voltage division circuit you will create on your breadboard.     
 
 `const float straightR = 9140.0; // resistance when straight`
 `const float bentR = 16000; // resistance at 90 deg`
