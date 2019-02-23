@@ -6,4 +6,6 @@ Before building your flex sensor circuit, use a multimeter to measure the resist
 
 Also, the pins of a flex sensor aren't as thick as most other sensors or basic components normally used with a breadboard. This difference in thickness causes the flex sensor to easily slip out of the breadboard during testing. Be sure to firmly hold the flex sensor in place during testing, or if possible solder the flex sensor in place.
 
+
+
  
