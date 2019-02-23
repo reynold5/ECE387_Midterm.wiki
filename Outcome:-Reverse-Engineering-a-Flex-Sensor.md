@@ -11,6 +11,7 @@ Also, the pins of a flex sensor aren't as thick as most other sensors or basic c
 `const int sensorINPUT = A0; // Pin connected to voltage divider output`
 
 `const float VCC = 4.98; // Measured voltage of Ardunio 5V line`
+
 `const float resistorVALUE = 10968; `
 
 In the line of code above, the resisorVALUE should be the total resistance of all resistors within your circuit (excluding any resistance taken from your flex sensor).  This should be a value between the measured resistance values of your straight and bent flex sensor.    
