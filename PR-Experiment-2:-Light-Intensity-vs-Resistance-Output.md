@@ -19,5 +19,6 @@
 2. Copy the source code provided into the Arduino software, compile the program, and upload it to the microprocessor.
 3. Ensure your Arduino microprocessor and attached circuitry are relocated to a very dark room. Ensure the measurement panel on the Arduino software is displayed.
 4. Using your ruler, measure the diameter of the face of your flashlight (my flashlight face was 3.60cm). In 0.25cm increments, make square cutouts in your foam board that increase by 0.25cm increments until you've made a cutout the same diameter of your flashlight. Below is a figure of the desired outcome. 
+![](https://i.imgur.com/OrM3fxx.jpg)
 
 **Discussion & Limitations:**
