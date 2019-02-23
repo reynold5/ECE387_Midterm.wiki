@@ -6,15 +6,14 @@ Before building your flex sensor circuit, use a multimeter to measure the resist
 
 Also, the pins of a flex sensor aren't as thick as most other sensors or basic components normally used with a breadboard. This difference in thickness causes the flex sensor to easily slip out of the breadboard during testing. Be sure to firmly hold the flex sensor in place during testing, or if possible solder the flex sensor in place.
 
-**Examination of Source Code:** The following provides important information relating how the source code provided works in relation to the flex sensor simple circuit. Multiple variable within the code can be adjusted to improve measurement data for overall sensitivity of the flex sensor circuit and print outs. 
+**Examination of Source Code:** The following provides important information relating how the source code provided works in relation to the flex sensor simple circuit. Multiple variable within the code can be adjusted to improve measurement data and overall sensitivity of the flex sensor circuit. 
 
 `const int sensorINPUT = A0; // Pin connected to voltage divider output`
 
-`const float VCC = 4.98; // Measured voltage of Ardunio 5V line`
-`const float resistorVALUE = 10968; // Total resistance value of any resistors used in the circuit`
-`//Choose a total resistance value in between your straightR and bentR value`
-`//Your resistorVALUE contributes to the sensitivity of your measurements`
 
+`const float VCC = 4.98; // Measured voltage of Ardunio 5V line`
+`const float resistorVALUE = 10968; // Total resistance value of resistors in series with flex sensor`
+In the 
 
 `const float straightR = 9140.0; // resistance when straight`
 `const float bentR = 16000; // resistance at 90 deg`
