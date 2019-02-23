@@ -49,11 +49,13 @@ The variable flexADC above takes the voltage change caused by the flexing of the
 
   `float angle = map(flexR, straightR, bentR,`
                    `0, 90.0);`
+
   `Serial.println("Bend: " + String(angle) + " degrees");`
+
   `Serial.println();`
 
   `delay(500);`
 
-
+After the flexR calculation has been made, this resistance value is used to with the map function to correlate the angle associated with each resistance value. The value for 0 degree is associated with the resistance value when the flex sensor is straight (straightR) and the value fir 90 degrees is associated with the resistance of the flex sensor bent at approximately 90 degrees (bentR). This map function may be adjusted depending on the users desired system response. For example, if the user wants to map the flex sensors resistance at the 135 degree mark then the initial bentR resistance of the flex sensor should be taken again with the sensor independent of the circuit. Once bentR is updated with the new resistance, the angle variable with the map function would be changed to: angle = map(flexR, straightR, bentR, 0, 135.0).  
 
  
