@@ -18,8 +18,7 @@
 1. Arrange the photoresistor and the 10k ohm resistor as illustrated in the "PR Simple Circuit Source Code" document located in the "Code" tab above.
 2. Copy the source code provided into the Arduino software, compile the program, and upload it to the microprocessor.
 3. Ensure your Arduino microprocessor and attached circuitry are relocated to a very dark room. Ensure the measurement panel on the Arduino software is displayed.
-4.
-5. Using the tape measure, measure 18.5 inches above the photoresistor circuitry and mark this height (mark this in a way where you will know exactly at what level to continue to bring the flashlight up too).
-6. Using one piece of cellophane paper at a time, cover the face of the flashlight with the paper and secure with the rubber band.
-7. Shine the filtered light (at a height of 18.5 inches) directly onto the photoresistor. 
-8.
+4. Using the tape measure, measure 18.5 inches above the photoresistor circuitry and mark this height (mark this in a way where you will know exactly at what level to continue to bring the flashlight up too).
+5. Using one piece of cellophane paper at a time, cover the face of the flashlight with the paper and secure with the rubber band.
+6. Shine the filtered light (at a height of 18.5 inches) directly onto the photoresistor. 
+7. Record the resistance value displayed on the measurement display of the Arduino software for each color of filtered light.
