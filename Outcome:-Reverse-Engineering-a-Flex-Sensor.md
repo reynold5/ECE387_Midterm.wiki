@@ -31,17 +31,15 @@ When you take your initial bent resistance measurement for your flex sensor, you
   `Serial.begin(9600);`
   `pinMode(sensorINPUT, INPUT);`
 `}`
-
 `void loop() `
 `{`
   `int flexADC = analogRead(sensorINPUT); //Reads voltage change made by bending of sensor`
-  `//Stores voltage change as an ADC factor between 0-10
-  `float flexV = flexADC * VCC / 1023.0; //Converts ADC value into a voltage`
-  `float flexR = resistorVALUE * (VCC / flexV - 1.0); //Calculates resistance of flex sensor`
-  `Serial.println("Resistance: " + String(flexR) + " ohms");`
 
-  `// Use the calculated resistance to estimate the sensor's`
-  `// bend angle:`
+  `float flexV = flexADC * VCC / 1023.0; //Converts ADC value into a voltage`
+
+  `float flexR = resistorVALUE * (VCC / flexV - 1.0); //Calculates resistance of flex sensor`
+
+  `Serial.println("Resistance: " + String(flexR) + " ohms");`
 
 The variable flexADC above takes the voltage change caused by the flexing of the flex sensor (which causes a resistance change in the voltage division circuit, thus creating a voltage change on pin A0), and converts this voltage change through an ADC converter into a number between 0-1023.  
 
