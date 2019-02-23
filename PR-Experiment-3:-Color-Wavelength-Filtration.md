@@ -22,3 +22,7 @@
 5. Using one piece of cellophane paper at a time, cover the face of the flashlight with the paper and secure with the rubber band.
 6. Shine the filtered light (at a height of 18.5 inches) directly onto the photoresistor. 
 7. Record the resistance value displayed on the measurement display of the Arduino software for each color of filtered light.
+
+**Results:**
+
+**Discussion & Limitations:**
