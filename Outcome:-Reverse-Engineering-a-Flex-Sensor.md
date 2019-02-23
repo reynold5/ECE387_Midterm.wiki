@@ -9,6 +9,7 @@ Also, the pins of a flex sensor aren't as thick as most other sensors or basic c
 **Examination of Source Code:** The following provides important information relating how the source code provided works in relation to the flex sensor simple circuit. Multiple variable within the code can be adjusted to improve measurement data and overall sensitivity of the flex sensor circuit. 
 
 `const int sensorINPUT = A0; // Pin connected to voltage divider output`
+
 `const float VCC = 4.98; // Measured voltage of Ardunio 5V line`
 `const float resistorVALUE = 10968; `
 
