@@ -1,1 +1,2 @@
-as
+**Purpose:** The purpose of this experiment is to evaluate any effects light color filtration (or more generally the wavelength of light) may have on the resistance output of a photoresistor.  The light emitted from a 200 lumen flashlight will be filtered by color using cellophane paper to determine how the resistance of the photoresistor is affected, if at all. Green, red, yellow, blue, and violet wavelengths will be tested. 
+
