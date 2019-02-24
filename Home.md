@@ -2,7 +2,7 @@ Welcome to my midterm project on the Photoresistor and Flex Sensor! Please, make
 
 **General Information:**
 
-**Photoresistors** (also known as Light Dependent Resistor or Photocells), use semi-conductive material to detect the presence or absence of light. Levels of light intensity correlate with the resistance levels of the photoresistor. All supporting documents to the right will examine the photoresistor as a light detecting device, meaning resistances will decrease at greater intensities of light.  The photoresistor may also be used to detect the absence of light with minimal additions to a simple photoresistor circuit, but the specifications of these circuits will not be discussed here. Average cost of one photoresistor is approximately $0.95.  
+**Photoresistors** (also known as Light Dependent Resistor or Photocells), use semi-conductive material to detect the presence or absence of light. Levels of light intensity correlate with the resistance levels of the photoresistor. All supporting documents to the right will examine the photoresistor as a light detecting device, meaning resistances will decrease at greater intensities of light and increase in low light.  The photoresistor may also be used to detect the absence of light with minimal additions to a simple photoresistor circuit, but the specifications of these circuits will not be discussed here. Average cost of one photoresistor is approximately $0.95.  
 
 Reference Info/For more general information: https://www.electronics-notes.com/articles/electronic_components/resistors/light-dependent-resistor-ldr.php
 
