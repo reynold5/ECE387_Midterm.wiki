@@ -27,9 +27,8 @@
 
 ![](https://i.imgur.com/0Jhh2qs.png)
 
-Table 1 provides the color of light in relation to its wavelength. 
+Table 1 provides the color of light in relation to its wavelength.
+ 
 ![](https://i.imgur.com/7h9rcif.png)
-
-
 
 **Discussion & Limitations:**
