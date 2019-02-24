@@ -27,7 +27,7 @@
 
 ![](https://i.imgur.com/0Jhh2qs.png)
 
-Table 1 provides the appropriate color of light in relation to its wavelength. 
+Table 1 provides the color of light in relation to its wavelength. 
 
 
 
