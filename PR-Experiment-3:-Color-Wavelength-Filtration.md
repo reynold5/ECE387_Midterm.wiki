@@ -31,4 +31,4 @@ Table 1 provides the color of light in relation to its wavelength.
  
 ![](https://i.imgur.com/7h9rcif.png)
 
-**Discussion & Limitations:**
+**Discussion & Limitations:** Unlike the other experiments, there is no clear linear relationship between the wavelength of light and the resistance output of the photoresistor. The highest resistance values seem to be present on either end of the visible light spectrum (violet and red light).  
