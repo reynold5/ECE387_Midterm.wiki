@@ -33,4 +33,4 @@ Table 1 provides the color of light in relation to its wavelength.
 
 **Discussion & Limitations:** Unlike the other experiments, there is no clear linear relationship between the wavelength of light and the resistance output of the photoresistor. The highest resistance values seem to be present on either end of the visible light spectrum (violet/blue and red light). The resistance seems to cut in half and reach its lowest values in the middle of the visible light spectrum (specifically around yellow and orange light threshold). 
 
-Since cellophane paper was used for filtering, only the colors listed above were tested, because of this limitation, extrapolation was used to estimate resistance values at wavelengths between tested wavelengths. 
+Since cellophane paper was used for filtering, only the colors listed above were tested, because of this limitation, extrapolation was used to estimate resistance values at wavelengths between those capable of being tested. This extrapolation gives a general idea of what resistance values you might see at various other wavelengths within the spectrum. 
