@@ -24,6 +24,7 @@
 7. Record the resistance value displayed on the measurement display of the Arduino software for each color of filtered light.
 
 **Results:**  The following figure illustrates how wavelength of light (in nm) correlates with the resistance output of the photoresistor. The red dots represent actual measured values of resistance at specific wavelengths, while the blue line represents extrapolated values for wavelengths outside of those able to be tested. 
+
 ![](https://i.imgur.com/0Jhh2qs.png)
 
 **Discussion & Limitations:**
