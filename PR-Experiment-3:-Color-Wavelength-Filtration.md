@@ -31,4 +31,5 @@ Table 1 provides the color of light in relation to its wavelength.
  
 ![](https://i.imgur.com/7h9rcif.png)
 
-**Discussion & Limitations:** Unlike the other experiments, there is no clear linear relationship between the wavelength of light and the resistance output of the photoresistor. The highest resistance values seem to be present on either end of the visible light spectrum (violet/blue and red light). Resistance drops  
+**Discussion & Limitations:** Unlike the other experiments, there is no clear linear relationship between the wavelength of light and the resistance output of the photoresistor. The highest resistance values seem to be present on either end of the visible light spectrum (violet/blue and red light). The resistance seems to cut in half and reach its lowest values in the middle of the visible light spectrum (specifically around yellow and orange light threshold). 
+
