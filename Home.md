@@ -6,7 +6,7 @@ Welcome to my midterm project on the Photoresistor and Flex Sensor! Please, make
 
 Reference Info/For more general information: https://www.electronics-notes.com/articles/electronic_components/resistors/light-dependent-resistor-ldr.php
 
-YouTube Video: Working Photoresistor:
+**YouTube Video:** Working Photoresistor:
 https://www.youtube.com/watch?v=o27PYvmryK4
 
 
@@ -14,7 +14,8 @@ https://www.youtube.com/watch?v=o27PYvmryK4
 
 Reference Info/For more general information: https://components101.com/sensors/flex-sensor-working-circuit-datasheet
 
-YouTube Video: Working Flex Sensor: 
+**YouTube Video:** Working Flex Sensor: 
+https://www.youtube.com/watch?v=1JObCK1iln4
 
 
 
